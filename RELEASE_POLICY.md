@@ -84,10 +84,10 @@ rewrite an immutable tag or force-push.
 
 The composite action currently depends on:
 
-- `postman-cs/postman-bootstrap-action@v2.23.3`
-- `postman-cs/postman-repo-sync-action@v3.0.1`
-- `postman-cs/postman-smoke-flow-action@v3.8.0` when `flow-path` or `flow-mode` is set
-- `postman-cs/postman-insights-onboarding-action@v2.5.3` when Insights is enabled
+- `postman-cs/postman-bootstrap-action@v2.23.6`
+- `postman-cs/postman-repo-sync-action@v3.0.3`
+- `postman-cs/postman-smoke-flow-action@v3.8.2` when `flow-path` or `flow-mode` is set
+- `postman-cs/postman-insights-onboarding-action@v2.5.5` when Insights is enabled
 
 Because these are immutable sibling pins, a consumer who pins `postman-api-onboarding-action` to an immutable tag gets a reproducible lower-level action set at runtime.
 
